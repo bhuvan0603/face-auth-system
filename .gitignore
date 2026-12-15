@@ -2,19 +2,21 @@
 venv/
 .venv/
 __pycache__/
-*.pyc
+*.py[cod]
 
 # Node
 node_modules/
 build/
 
-# Env
+# Environment variables
 .env
+.env.*
 
 # Database
 *.db
+*.db-shm
+*.db-wal
 
 # OS
 .DS_Store
-Thumbs.db__pycache__/
-*.pyc
+Thumbs.db
